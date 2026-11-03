@@ -53,4 +53,5 @@ public class ArrayListDiferentMethods {
          Integer[] arr= nums2.toArray(new Integer[0]);
          System.out.println(java.util.Arrays.toString(arr));
     }
-}
+} 
+
